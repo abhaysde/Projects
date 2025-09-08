@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Welcome Page</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" th:href="@{/css/style.css}" />
+<style>
+body {
+	font-family: Arial, sans-serif;
+	padding: 30px;
+	background-color: #f4f4f4;
+}
+
+h1 {
+	text-align: center;
+	color: #333;
+}
+
+.section {
+	background-color: #fff;
+	padding: 20px;
+	margin: 20px auto;
+	max-width: 600px;
+	border-radius: 10px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+	text-align: center;
+	color: #444;
+}
+
+.buttons {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 15px;
+	margin-top: 20px;
+}
+
+.buttons a {
+	padding: 10px 20px;
+	background-color: #007bff;
+	color: white;
+	text-decoration: none;
+	border-radius: 6px;
+	transition: background-color 0.3s ease;
+}
+
+.buttons a:hover {
+	background-color: #0056b3;
+}
+</style>
+</head>
+<body>
+
+	<h1>Welcome to Student & School Management Portal</h1>
+
+	<div class="section">
+		<h2>Student Operations</h2>
+		<div class="buttons">
+			<a th:href="@{/student/}">Student Dashboard</a>
+		</div>
+	</div>
+
+	<div class="section">
+		<h2>School Operations</h2>
+		<div class="buttons">
+			<a th:href="@{/school/}">School Dashboard</a>
+		</div>
+	</div>
+	<div class="section">
+		<h2>School Based Students Data</h2>
+		<div class="buttons">
+			<a th:href="@{/school/}">School Dashboard</a>
+		</div>
+	</div>
+
+</body>
+</html>
